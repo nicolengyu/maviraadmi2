@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: nicolengyu/maviraadmi
+  repo: nicolengyu/maviraadmi2
   branch: main
 
 media_folder: "uploads"
